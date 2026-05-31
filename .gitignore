@@ -1,0 +1,5 @@
+service.db
+sessions.db
+.env
+node_modules/
+uploads/

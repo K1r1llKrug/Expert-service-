@@ -1,0 +1,162 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Администратор",
+      "email": "admin@example.com",
+      "password": "$2a$10$Aho8AbXGh2H8NXvvJFfVFuGpYsalqOGF5Er04K/BjWNmvi4mGuX2C",
+      "role": "admin",
+      "avatar": "/uploads/default-avatar.png",
+      "created_at": "2026-05-11T19:29:51.912Z"
+    },
+    {
+      "id": 2,
+      "name": "Иван Мастеров",
+      "email": "master@example.com",
+      "password": "$2a$10$4GTh1Vr9f59eabXXNuLfWu0yEnTvbvSTLETizJtBH.qlT8fbKH06W",
+      "role": "master",
+      "avatar": "/uploads/default-avatar.png",
+      "created_at": "2026-05-11T19:29:52.015Z"
+    },
+    {
+      "id": 3,
+      "name": "Тестовый Пользователь",
+      "email": "user@example.com",
+      "password": "$2a$10$walHTjs4AtLFvFAzrQMA5OZOfFaez1Yzg7n8A87zZ8LpGpQKsUkQu",
+      "role": "user",
+      "avatar": "/uploads/default-avatar.png",
+      "created_at": "2026-05-11T19:29:52.110Z"
+    },
+    {
+      "id": 4,
+      "name": "илья",
+      "email": "qweewq@gmail.com",
+      "password": "$2a$10$C9EqQ/L.Z3UjSNGa7F3lY.nicC/.CEn8XG8bQXDZ6Qb.RqSSfhhEm",
+      "role": "user",
+      "avatar": "/uploads/default-avatar.png",
+      "created_at": "2026-05-11T19:31:24.583Z"
+    },
+    {
+      "id": 5,
+      "name": "илья",
+      "email": "qwe@gmail.com",
+      "password": "$2a$10$4hRPgOOQqsybNoRoNrDJyuX2o.z/fjHZysofJtX9FcUx379cVQRfq",
+      "role": "user",
+      "avatar": "/uploads/default-avatar.png",
+      "created_at": "2026-05-11T19:32:29.918Z"
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "name": "Ремонт холодильников",
+      "description": "Диагностика и ремонт любых холодильников",
+      "price": 1500,
+      "image": null,
+      "created_at": "2026-05-11T19:29:52.110Z"
+    },
+    {
+      "id": 2,
+      "name": "Ремонт стиральных машин",
+      "description": "Быстрый ремонт стиральных машин",
+      "price": 1800,
+      "image": null,
+      "created_at": "2026-05-11T19:29:52.110Z"
+    },
+    {
+      "id": 3,
+      "name": "Ремонт телевизоров",
+      "description": "Ремонт LED, LCD, OLED телевизоров",
+      "price": 1200,
+      "image": null,
+      "created_at": "2026-05-11T19:29:52.110Z"
+    }
+  ],
+  "requests": [],
+  "reviews": [
+    {
+      "id": 1,
+      "user_id": 3,
+      "user_name": "Алексей",
+      "rating": 5,
+      "comment": "Отличный сервис! Быстро починили холодильник!",
+      "master_response": null,
+      "created_at": "2026-05-11T19:29:52.110Z"
+    },
+    {
+      "id": 2,
+      "user_id": 3,
+      "user_name": "Мария",
+      "rating": 5,
+      "comment": "Мастер приехал вовремя, всё сделал качественно. Спасибо!",
+      "master_response": null,
+      "created_at": "2026-05-11T19:29:52.110Z"
+    }
+  ],
+  "news": [
+    {
+      "id": 1,
+      "title": "🎉 Открытие нового сервисного центра!",
+      "content": "Мы рады сообщить об открытии нового сервисного центра по адресу: г. Оренбург, ул. Терешкова, 134а.",
+      "image": null,
+      "created_at": "2026-05-11T19:29:52.110Z"
+    },
+    {
+      "id": 2,
+      "title": "🔥 Скидка 20% на ремонт холодильников",
+      "content": "Только в июне действует специальное предложение - скидка 20% на ремонт холодильников всех марок.",
+      "image": null,
+      "created_at": "2026-05-11T19:29:52.110Z"
+    },
+    {
+      "id": 3,
+      "title": "👨‍🔧 Набор мастеров по ремонту бытовой техники",
+      "content": "В связи с расширением штата приглашаем опытных мастеров по ремонту бытовой техники.",
+      "image": null,
+      "created_at": "2026-05-11T19:29:52.110Z"
+    }
+  ],
+  "vacancies": [
+    {
+      "id": 1,
+      "title": "Мастер по ремонту холодильников",
+      "description": "В штат требуется опытный мастер по ремонту холодильников",
+      "requirements": "Опыт работы от 1 года, знание электроники",
+      "salary": "от 60 000 руб.",
+      "created_at": "2026-05-11T19:29:52.110Z"
+    },
+    {
+      "id": 2,
+      "title": "Мастер по ремонту стиральных машин",
+      "description": "Ищем специалиста по ремонту стиральных машин всех брендов",
+      "requirements": "Опыт работы от 1 года",
+      "salary": "от 55 000 руб.",
+      "created_at": "2026-05-11T19:29:52.110Z"
+    },
+    {
+      "id": 3,
+      "title": "Администратор сервисного центра",
+      "description": "Прием заявок, работа с клиентами",
+      "requirements": "Коммуникабельность, знание ПК",
+      "salary": "35 000 - 40 000 руб.",
+      "created_at": "2026-05-11T19:29:52.110Z"
+    }
+  ],
+  "photos": [
+    {
+      "id": 1,
+      "title": "Наш сервисный центр",
+      "image": "/uploads/img-1778527860489-771815866.png",
+      "created_at": "2026-05-11T19:31:00.499Z"
+    }
+  ],
+  "nextId": {
+    "users": 6,
+    "services": 4,
+    "requests": 1,
+    "reviews": 3,
+    "news": 4,
+    "vacancies": 4,
+    "photos": 2
+  }
+}
